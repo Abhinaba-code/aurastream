@@ -6,6 +6,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Input } from "@/components/ui/input";
+import { Separator } from "@/components/ui/separator";
 
 const rooms = playlists.map((p, i) => ({
   ...p,
