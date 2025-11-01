@@ -1,6 +1,7 @@
 "use client";
 
-import { useFormState, useFormStatus } from "react-dom";
+import { useFormStatus } from "react-dom";
+import { useActionState } from "react";
 import { handleAuraPlaylist } from "@/app/actions";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
@@ -34,7 +35,7 @@ function SubmitButton() {
 }
 
 export function AuraPrompt() {
-  const [state, formAction] = useFormState(handleAuraPlaylist, initialState);
+  const [state, formAction] = useActionState(handleAuraPlaylist, initialState);
   const { toast } = useToast();
   const formRef = useRef<HTMLFormElement>(null);
 

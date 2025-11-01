@@ -1,6 +1,7 @@
 "use client";
 
-import { useFormState, useFormStatus } from "react-dom";
+import { useFormStatus } from "react-dom";
+import { useActionState } from "react";
 import { handleCoverArtGeneration } from "@/app/actions";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
@@ -29,7 +30,7 @@ function SubmitButton() {
 }
 
 export function CoverArtGenerator({ playlist }: { playlist: Playlist }) {
-  const [state, formAction] = useFormState(handleCoverArtGeneration, initialState);
+  const [state, formAction] = useActionState(handleCoverArtGeneration, initialState);
   const [generatedImage, setGeneratedImage] = useState<string | null>(null);
   const titleRef = useRef<HTMLInputElement>(null);
   const descriptionRef = useRef<HTMLTextAreaElement>(null);
