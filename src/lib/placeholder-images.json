@@ -1,3 +1,94 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "artist1",
+      "description": "Photo of artist Neon Dreams",
+      "imageUrl": "https://images.unsplash.com/photo-1618938225889-a87f84263cc8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtdXNpY2lhbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MTkyNTY4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "musician portrait"
+    },
+    {
+      "id": "artist2",
+      "description": "Photo of artist Crimson Tide",
+      "imageUrl": "https://images.unsplash.com/photo-1583331083321-0d4fd2b03cc5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiYW5kJTIwcGhvdG98ZW58MHx8fHwxNzYyMDA4NzEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "band photo"
+    },
+    {
+      "id": "artist3",
+      "description": "Photo of artist Echoes of Earth",
+      "imageUrl": "https://images.unsplash.com/photo-1619067321513-bb55a012e9b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzaW5nZXIlMjBjbG9zZXVwfGVufDB8fHx8MTc2MTk1MTU4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "singer closeup"
+    },
+    {
+      "id": "artist4",
+      "description": "Photo of artist Starlight Serenade",
+      "imageUrl": "https://images.unsplash.com/photo-1619386113777-f92dd987bfb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkaiUyMGNvbnNvbGV8ZW58MHx8fHwxNzYyMDA4NzEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dj console"
+    },
+    {
+      "id": "track1",
+      "description": "Cover art for Midnight Drive",
+      "imageUrl": "https://images.unsplash.com/photo-1637863611072-7441a3609d28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxuaWdodCUyMHJvYWR8ZW58MHx8fHwxNzYyMDA2Nzc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "night road"
+    },
+    {
+      "id": "track2",
+      "description": "Cover art for Ocean's Breath",
+      "imageUrl": "https://images.unsplash.com/photo-1560260240-c6ef90a163a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxvY2VhbiUyMHdhdmV8ZW58MHx8fHwxNzYyMDAxNjM0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ocean wave"
+    },
+    {
+      "id": "track3",
+      "description": "Cover art for City Lights",
+      "imageUrl": "https://images.unsplash.com/photo-1708474660686-7a00a0ffe4ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2l0eSUyMG5pZ2h0fGVufDB8fHx8MTc2MTk1ODg4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city night"
+    },
+    {
+      "id": "track4",
+      "description": "Cover art for Forest Lullaby",
+      "imageUrl": "https://images.unsplash.com/photo-1495395226200-8fbf6b720b8c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Zm9yZXN0JTIwcGF0aHxlbnwwfHx8fDE3NjE5MjY2MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "forest path"
+    },
+    {
+      "id": "track5",
+      "description": "Cover art for Retrograde",
+      "imageUrl": "https://images.unsplash.com/photo-1681548138357-fa3d6e8e3702?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhYnN0cmFjdCUyMHBhdHRlcm5zfGVufDB8fHx8MTc2MjAwMDYzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract patterns"
+    },
+    {
+      "id": "track6",
+      "description": "Cover art for Solar Flare",
+      "imageUrl": "https://images.unsplash.com/photo-1645235142939-096560a17aab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdW4lMjBzcGFjZXxlbnwwfHx8fDE3NjE4OTU3OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sun space"
+    },
+    {
+      "id": "track7",
+      "description": "Cover art for Lost in Thought",
+      "imageUrl": "https://images.unsplash.com/photo-1584598788860-2695a3a6c874?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZXJzb24lMjB0aGlua2luZ3xlbnwwfHx8fDE3NjE5MzE4ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person thinking"
+    },
+    {
+      "id": "track8",
+      "description": "Cover art for Morning Coffee",
+      "imageUrl": "https://images.unsplash.com/photo-1458819714733-e5ab3d536722?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29mZmVlJTIwY3VwfGVufDB8fHx8MTc2MTk4OTQxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee cup"
+    },
+    {
+      "id": "playlist1",
+      "description": "Playlist cover for 'Coding Session'",
+      "imageUrl": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb2RlJTIwc2NyZWVufGVufDB8fHx8MTc2MTk0NTM2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code screen"
+    },
+    {
+      "id": "playlist2",
+      "description": "Playlist cover for 'Late Night Vibes'",
+      "imageUrl": "https://images.unsplash.com/photo-1661036495210-e8e5b0d2ceff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtb29ubGl0JTIwc2t5fGVufDB8fHx8MTc2MjAwODcxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "moonlit sky"
+    },
+    {
+      "id": "playlist3",
+      "description": "Playlist cover for 'Workout Beats'",
+      "imageUrl": "https://images.unsplash.com/photo-1491609154219-ffd3ffafd992?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJzb24lMjBydW5uaW5nfGVufDB8fHx8MTc2MTk5MDE1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person running"
+    }
+  ]
 }
